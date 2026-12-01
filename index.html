@@ -411,6 +411,9 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 /* Compact chapter spacing; original benchmark content and controls are retained. */
 section.ch{padding-block:clamp(36px,4vw,56px)}
 @media(max-width:760px){section.ch{padding-block:28px}}
+
+/* the cover is removed for now */
+#hero .cover-art{display:none!important}
 </style></head><body>
 <header class="top"><div class="in">
   <button class="menu-btn" id="menuBtn" aria-label="Menu"><i><b></b><b></b></i><span data-k="ui.menu"></span></button>
@@ -428,7 +431,7 @@ section.ch{padding-block:clamp(36px,4vw,56px)}
 <section class="studio" id="hero" data-nav="nav.hero">
   <div class="cover-art">
     <h1 class="sr-only">Who Said What When</h1>
-    <img src="assets/who-said-what-when-poster.png" width="2172" height="724" fetchpriority="high" decoding="async" alt="Two speakers exchange blue and amber sound waves, with two separate evidence segments connected to one answer.">
+    <img width="2172" height="724" fetchpriority="high" decoding="async" alt="Two speakers exchange blue and amber sound waves, with two separate evidence segments connected to one answer.">
   </div>
   <div class="st-wrap">
     <div class="st-q"><span class="lbl" style="color:var(--studio-ink-2)" data-k="hs.q"></span><p id="stQ"></p></div>
